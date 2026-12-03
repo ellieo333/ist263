@@ -1,4 +1,4 @@
-body, footer{
+body{
     background-color: #99ccff;
 }
 span{
@@ -88,14 +88,18 @@ iframe{
         
     }
 }
+footer{
+    background-color:#99ccff;
+    color: black;
+}
 .skip{
-    background-color: #FFFFFF;
+    background-color: #7E024A;
     padding: 8px;
     border: 2px, solid, #073996;
     position: absolute; /* position relative to top left corner (viewport)*/
     left: -999px; /*pushes item off screen*/
     top: 10px;
-    color: #7E024A;
+    color: #FFFFFF;
 }
 .skip:focus {/* focus is when person is on the element*/
     left: 10px;
