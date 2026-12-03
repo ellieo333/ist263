@@ -1,7 +1,10 @@
 body{
     background-color: #99ccff;
 }
-
+span{
+    color: #dddbdb;
+    Background-color: #7E024A;
+}
 a{
     color: #cc0066;
 }
@@ -82,7 +85,7 @@ iframe{
     }
     span{
         display: none;
-        background-color: #FFFFFF;
+        
     }
 }
 .skip{
