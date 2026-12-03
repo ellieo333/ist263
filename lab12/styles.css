@@ -50,7 +50,7 @@ nav a:hover{
 }
 .intro{
     border: 5px, solid, #520675;
-    background-color: #f581a7;
+    background-color: #F9AEC8;
     margin: 10px, 0px;
     padding: 10px;
     border-radius: 1em;
@@ -124,7 +124,7 @@ td{
 }
 .lists{
     display: flex;
-    background-color: #f581a7;
+    background-color: #F9AEC8;
     margin: 0px, auto;
     padding: 10px;
     border-radius: 1em;
@@ -132,23 +132,32 @@ td{
 }
 .lists div{
     flex: 1;
-    width: 50%;
     margin: 0px, auto;
     padding: 10px;
     border-radius: 1em;
     
 } 
+div h3{
+    font-size: 2em;
+}
+.names {
+    margin-left: 0;
+}
+
 #green{
     color: #03440e;
     -webkit-text-stroke: .75px #000000;
+    font-size: 1.5em;
 }
 #pink{
-    color: #ce0a65;
+    color: #931B53;
     -webkit-text-stroke: .75px #000000;
+    font-size: 1.5em;
 }
 #orange{
     color: #e7500a;
     -webkit-text-stroke: .75px #000000;
+    font-size: 1.5em;
 }
 @media only screen and (max-width: 600px){
     nav a{
