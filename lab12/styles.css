@@ -95,7 +95,7 @@ iframe{
     position: absolute; /* position relative to top left corner (viewport)*/
     left: -999px; /*pushes item off screen*/
     top: 10px;
-    color: #FF6BB3;
+    color: #7E024A;
 }
 .skip:focus {/* focus is when person is on the element*/
     left: 10px;
