@@ -5,11 +5,11 @@ body{
 a{
     color: #cc0066;
 }
-p{
-    color:  #A70267;
+p, div{
+    color:  #520675;
 }
-h1{
-    color: #9E003F; 
+h1, h2{
+    color: #780734; 
 }
 nav{
     background-color:#7E024A;
@@ -56,6 +56,12 @@ nav a:hover{
 .column2{
     padding: 20px;
     flex: 1;
+    
+
+}
+.column2 a{
+    color:  #520675;
+   
 }
 .column3{
     padding: 20px;
