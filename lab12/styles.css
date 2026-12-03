@@ -12,13 +12,13 @@ h1{
     color: #ff0066; 
 }
 nav{
-    background-color:#ff6699;
+    background-color:#7E024A;
     padding: 10px;
     margin-bottom: 30px;
     border-radius: 1em;
 }
 nav a{
-    color: #A70267;
+    color: #DAD1E6;
 }
 nav a:hover{
     background-color: #6699ff;
@@ -79,13 +79,13 @@ iframe{
     }
 }
 .skip{
-    background-color: #cf1698;
+    background-color: #080231;
     padding: 8px;
     border: 2px, solid, #073996;
     position: absolute; /* position relative to top left corner (viewport)*/
     left: -999px; /*pushes item off screen*/
     top: 10px;
-    color: #000000;
+    color: #FF6BB3;
 }
 .skip:focus {/* focus is when person is on the element*/
     left: 10px;
