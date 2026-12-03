@@ -17,7 +17,7 @@ p, div{
 h1, h2, h3{
     color: #780734; 
     text-decoration: underline;
-    -webkit-text-stroke: .75px black;
+    -webkit-text-stroke: .75px #000000;
 }
 .skip{
     background-color: #69023E;
@@ -140,15 +140,15 @@ td{
 } 
 #green{
     color: #03440e;
-    -webkit-text-stroke: .75px black;
+    -webkit-text-stroke: .75px #000000;
 }
 #pink{
     color: #ce0a65;
-    -webkit-text-stroke: .75px black;
+    -webkit-text-stroke: .75px #000000;
 }
 #orange{
     color: #e7500a;
-    -webkit-text-stroke: .75px black;
+    -webkit-text-stroke: .75px #000000;
 }
 @media only screen and (max-width: 600px){
     nav a{
