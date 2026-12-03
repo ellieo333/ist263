@@ -18,6 +18,18 @@ h1, h2, h3{
     color: #780734; 
     text-decoration: underline;
 }
+.skip{
+    background-color: #69023E;
+    padding: 8px;
+    border: 2px, solid, #073996;
+    position: absolute; /* position relative to top left corner (viewport)*/
+    left: -999px; /*pushes item off screen*/
+    top: 10px;
+    color: #FFFFFF;
+}
+.skip:focus {/* focus is when person is on the element*/
+    left: 10px;
+}
 nav{
     background-color:#7E024A;
     padding: 10px;
@@ -35,20 +47,23 @@ nav a{
 nav a:hover{
     background-color: #6699ff;
 }
-.footer-right{
-    float: right;
-
-}
-.clear{
-    clear: both;
+.intro{
+    border: 5px, solid, #520675;
+    background-color: #f581a7;
+    margin: 10px, 0px;
+    padding: 10px;
+    border-radius: 1em;
+    margin-bottom: 30px;
 }
 .borderimg{
     width: 100%;
+    margin: 10px, 0px;
+    border-radius: 1em;
 }
 .row1{
     display: flex;
     flex-direction: row;
-    background-color: #ff6699;
+    background-color: #f581a7;
     margin: 10px;
     border-radius: 1em;
 
@@ -56,7 +71,7 @@ nav a:hover{
 .row2{
     display: flex;
     flex-direction: row;
-    background-color: #ff6699;
+    background-color: #f581a7;
     margin: 10px;
     border-radius: 1em;
     flex-wrap: wrap;
@@ -86,36 +101,41 @@ iframe{
 .borderimg{
     max-width: 100%;
 }
-@media only screen and (max-width: 600px){
-    nav a{
-        width: 100%;
-        display: block;
-        padding: 5px;
-    }
-    span{
-        display: none;
-    }
-}
 table{
     width: 100%;
     text-align: center;
-    border: 5px, groove, #520675;
+    border: 5px, solid, #520675;
+    flex-direction: row;
+    background-color: #f581a7;
+    margin: 10px, 0px;
+    border-radius: 1em;
 }
-th, td{
+th{
+    font-size: 1.25em;
+    border: 4px, solid, #ac0349;
+}
+td{
     border: 3.5px, solid, #cc0066;
+    font-weight: bold;
 }
 .skillhead{
     text-align: center;
 }
-.footer-right, .footer-left{
-    background-color:#99ccff;
-    color: black;
-}
 .lists{
     display: flex;
+    background-color: #f581a7;
+    margin: 0px, auto;
+    padding: 10px;
+    border-radius: 1em;
+    border: 5px, solid, #520675;
 }
 .lists div{
     flex: 1;
+    width: 50%;
+    margin: 0px, auto;
+    padding: 10px;
+    border-radius: 1em;
+    
 } 
 #green{
     color: #03440e;
@@ -126,15 +146,24 @@ th, td{
 #orange{
     color: #e7500a;
 }
-.skip{
-    background-color: #69023E;
-    padding: 8px;
-    border: 2px, solid, #073996;
-    position: absolute; /* position relative to top left corner (viewport)*/
-    left: -999px; /*pushes item off screen*/
-    top: 10px;
-    color: #FFFFFF;
+@media only screen and (max-width: 600px){
+    nav a{
+        width: 100%;
+        display: block;
+        padding: 5px;
+    }
+    span{
+        display: none;
+    }
 }
-.skip:focus {/* focus is when person is on the element*/
-    left: 10px;
+.footer-right, .footer-left{
+    background-color:#99ccff;
+    color: black;
+}
+.footer-right{
+    float: right;
+
+}
+.clear{
+    clear: both;
 }
