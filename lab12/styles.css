@@ -143,7 +143,9 @@ div h3{
 .names {
     margin-left: 0;
 }
-
+.names ul{
+    font-size: 1.5em;
+}
 #green{
     color: #03440e;
     -webkit-text-stroke: .75px #000000;
