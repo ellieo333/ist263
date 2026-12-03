@@ -148,17 +148,17 @@ div h3{
 }
 #green{
     color: #03440e;
-    -webkit-text-stroke: .75px #000000;
+    -webkit-text-stroke: .75px #03440e;
     font-size: 1.5em;
 }
 #pink{
     color: #8B1365;
-    -webkit-text-stroke: .75px #000000;
+    -webkit-text-stroke: .75px #8B1365;
     font-size: 1.5em;
 }
 #orange{
-    color: #e7500a;
-    -webkit-text-stroke: .75px #000000;
+    color: #913108 ;
+    -webkit-text-stroke: .75px #913108 ;
     font-size: 1.5em;
 }
 @media only screen and (max-width: 600px){
