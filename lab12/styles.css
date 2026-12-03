@@ -1,0 +1,92 @@
+body{
+    background-color: #99ccff;
+}
+
+a{
+    color: #cc0066;
+}
+p{
+    color:  #A70267;
+}
+h1{
+    color: #ff0066; 
+}
+nav{
+    background-color:#ff6699;
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 1em;
+}
+nav a{
+    color: #A70267;
+}
+nav a:hover{
+    background-color: #6699ff;
+}
+.footer-right{
+    float: right;
+
+}
+.clear{
+    clear: both;
+}
+.borderimg{
+    width: 100%;
+}
+.row1{
+    display: flex;
+    flex-direction: row;
+    background-color: #ff6699;
+    margin: 10px;
+    border-radius: 1em;
+
+}
+.row2{
+    display: flex;
+    flex-direction: row;
+    background-color: #ff6699;
+    margin: 10px;
+    border-radius: 1em;
+    flex-wrap: wrap;
+}
+.column1{
+    padding: 20px;
+    flex: 1;
+}
+.column2{
+    padding: 20px;
+    flex: 1;
+}
+.column3{
+    padding: 20px;
+    flex: 1;
+}
+iframe{
+    padding: 20px;
+    flex: 1;
+}
+.borderimg{
+    max-width: 100%;
+}
+@media only screen and (max-width: 600px){
+    nav a{
+        width: 100%;
+        display: block;
+        padding: 5px;
+    }
+    span{
+        display: none;
+    }
+}
+.skip{
+    background-color: #cf1698;
+    padding: 8px;
+    border: 2px, solid, #073996;
+    position: absolute; /* position relative to top left corner (viewport)*/
+    left: -999px; /*pushes item off screen*/
+    top: 10px;
+    color: #000000;
+}
+.skip:focus {/* focus is when person is on the element*/
+    left: 10px;
+}

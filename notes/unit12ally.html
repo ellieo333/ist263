@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A11y</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mogra&display=swap" rel="stylesheet">
+
+    <style>
+        .skip{
+            background-color: #ffA500;
+            padding: 8px;
+            border: 2px, solid, #000000;
+            position: absolute; /* position relative to top left corner (viewport)*/
+            left: -999px; /*pushes item off screen*/
+            top: 10px;
+        }
+        .skip:focus {/* focus is when person is on the element*/
+            left: 10px;
+        }
+        h1 {
+            font-family: "Mogra", system-ui;
+            font-weight: 400;
+            font-style: normal;
+        }
+    </style>
+    
+</head>
+
+<body>
+    <h1>Accessibility</h1>
+    <a href="#skip" class="skip">Skip to Content</a> <!-- bookmark links have a # sign-->
+    <nav>
+        <a href="http:www.amazon.com" tabindex="3">Amazon</a><br>
+        <a href="http:www.google.com" tabindex="2">Google</a><br>
+        <a href="http:www.ebay.com" tabindex="1">Ebay</a><br>
+    </nav>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium laboriosam animi molestiae, iusto perspiciatis voluptas incidunt laborum, ipsam molestias praesentium perferendis, repellat cum. Facere tempora ex ut doloremque, libero pariatur!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium laboriosam animi molestiae, iusto perspiciatis voluptas incidunt laborum, ipsam molestias praesentium perferendis, repellat cum. Facere tempora ex ut doloremque, libero pariatur!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium laboriosam animi molestiae, iusto perspiciatis voluptas incidunt laborum, ipsam molestias praesentium perferendis, repellat cum. Facere tempora ex ut doloremque, libero pariatur!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium laboriosam animi molestiae, iusto perspiciatis voluptas incidunt laborum, ipsam molestias praesentium perferendis, repellat cum. Facere tempora ex ut doloremque, libero pariatur!</p>
+    <p id="skip">This is the main content of the page</p>
+</body>
+</html>
