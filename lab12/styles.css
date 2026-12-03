@@ -4,24 +4,33 @@ body{
 span{
     color: #dddbdb;
     Background-color: #7E024A;
+    
 }
 a{
     color: #cc0066;
 }
 p, div{
     color:  #520675;
+    font-size: 1.25em;
+    
 }
-h1, h2{
+h1, h2, h3{
     color: #780734; 
+    text-decoration: underline;
 }
 nav{
     background-color:#7E024A;
     padding: 10px;
     margin-bottom: 30px;
     border-radius: 1em;
+    display: flex;
+    
 }
 nav a{
     color: #DAD1E6;
+    flex: 1;
+    text-align: center;
+    
 }
 nav a:hover{
     background-color: #6699ff;
@@ -85,12 +94,37 @@ iframe{
     }
     span{
         display: none;
-        
     }
+}
+table{
+    width: 100%;
+    text-align: center;
+    border: 5px, groove, #520675;
+}
+th, td{
+    border: 3.5px, solid, #cc0066;
+}
+.skillhead{
+    text-align: center;
 }
 .footer-right, .footer-left{
     background-color:#99ccff;
     color: black;
+}
+.lists{
+    display: flex;
+}
+.lists div{
+    flex: 1;
+} 
+#green{
+    color: #03440e;
+}
+#pink{
+    color: #ce0a65;
+}
+#orange{
+    color: #e7500a;
 }
 .skip{
     background-color: #69023E;
