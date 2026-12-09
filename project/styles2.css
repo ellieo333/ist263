@@ -164,7 +164,15 @@ footer a:hover{
     margin-top: 16px;
     
 }
-
+.photo-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin-top: 16px;
+}
+.photo-row img:first-child {
+    margin-right: 30px;
+}
 /*--------------ABOUT PAGE-------------*/
 
 #about-nav{
@@ -209,11 +217,15 @@ footer a:hover{
     margin: 0 0 10px 20px;
 }
 #population img{
+    flex: 1;
     float: left;
-    width: auto;
+    width: 45%;
     border-radius: 12px;
-    margin: 0 0 10px 20px;
+    margin: 0 0 10px 20px;  
+        
 }
+
+
 #selfie { 
     float: right; 
     width: 220px; 
