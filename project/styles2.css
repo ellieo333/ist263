@@ -134,7 +134,7 @@ footer a:hover{
     border: var(--r) solid transparent;
     border-radius: var(--r);
     padding: 20px 30px;
-    background: #fffdf8;
+    background: #fcf7ec;
     background-origin: border-box;
 
     mask:
@@ -202,6 +202,134 @@ footer a:hover{
 }
 
 /*--------------QUIZ PAGE--------------*/
+#quiz-nav {
+    margin-bottom: 30px;
+}
+
+/* three columns */
+.quiz-page main {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+.quiz-page main > section {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* the three cards, same look as the home page */
+#why-cat, #quiz, #care-needs {
+    flex: 1;                       /* stretches each card to the same height */
+    background: #fcf7ec;
+    border: 10px groove #ffe4c4;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 12px #000000;
+}
+
+/* makes the "Why Get A Cat?" h1 match the other two headings */
+.quiz-page .content-header {
+    font-size: 1.7em;
+}
+.lead-in {
+    font-weight: bold;
+}
+
+/* quiz questions: text on the left, photo on the right */
+.question {
+    display: flow-root;
+    min-width: 0;
+    background: #fffdf8;
+    border: 3px solid #ffe4c4;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 0 0 20px;
+}
+.question legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+.quiz-img {
+    float: right;
+    width: 35%;
+    border-radius: 12px;
+    margin: 0 0 10px 16px;
+}
+.answer {
+    margin-bottom: 8px;
+}
+.answer input {
+    accent-color: #6f8fe7;
+    margin-right: 6px;
+}
+
+/* submit button, styled like your nav */
+#submit-quiz {
+    display: block;
+    margin: 24px auto 0;
+    padding: 10px 28px;
+    background: #6f8fe7;
+    color: #fffdf8;
+    border: 3px solid #ffe4c4;
+    border-radius: 1em;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+#submit-quiz:hover {
+    background: #6699ff;
+}
+
+/* results: picture on the left, text on the right */
+#quiz-results {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+}
+#quiz-results img {
+    width: 40%;
+    border-radius: 12px;
+}
+
+/* care list */
+.care-list {
+    padding-left: 20px;
+}
+.care-list li {
+    margin-bottom: 14px;
+}
+#care-needs img {
+    display: block;
+    border-radius: 12px;
+    margin-top: 16px;
+}
+/* scalloped cloud border around the quiz */
+.quiz-page #middle-column {
+    filter: drop-shadow(1px 0 0 #000000) drop-shadow(-1px 0 0 #000000)
+            drop-shadow(0 1px 0 #000000) drop-shadow(0 -1px 0 #000000);
+}
+
+.quiz-page #quiz {
+    --r: 14px;
+    --d: 28px;
+    --o: calc(var(--r) + 1px);
+    border: var(--r) solid transparent;   /* replaces the groove border */
+    border-radius: var(--r);
+    box-shadow: none;                     /* a box-shadow would get cut off by the mask */
+    background: #fcf7ec;
+    background-origin: border-box;
+
+    mask:
+        linear-gradient(#000 0 0) padding-box,
+        radial-gradient(circle at 50% 100%, #000 calc(var(--r) - 1px), #0000 var(--r)) top / var(--d) var(--o) repeat-x,
+        radial-gradient(circle at 50% 0, #000 calc(var(--r) - 1px), #0000 var(--r)) bottom / var(--d) var(--o) repeat-x,
+        radial-gradient(circle at 100% 50%, #000 calc(var(--r) - 1px), #0000 var(--r)) left / var(--o) var(--d) repeat-y,
+        radial-gradient(circle at 0 50%, #000 calc(var(--r) - 1px), #0000 var(--r)) right / var(--o) var(--d) repeat-y;
+    mask-origin: border-box;
+}
 
 /*---------ALL PHOTO DESIGNS-----------*/
 
@@ -218,23 +346,23 @@ footer a:hover{
 }
 .photo-row {
     display: flex;
-    gap: 20px;               /* the space between the two images */
+    gap: 20px;              
     align-items: flex-start;
     margin-top: 16px;
 }
 
 .photo-row img {
-    min-width: 0;            /* lets them shrink instead of overflowing */
+    min-width: 0;            
     margin: 0;
-    border-radius: 12px;     /* keeps the rounded corners the old rule gave them */
+    border-radius: 12px;     
 }
 
 .photo-row img:first-child {
-    flex: 1;                 /* lineup gets about two thirds */
+    flex: 1;                
 }
 
 .photo-row img:last-child {
-    flex: 1;                 /* map gets about one third */
+    flex: 1;                
 }
 
 
@@ -298,6 +426,28 @@ footer a:hover{
     }
     .photo-row {
     flex-direction: column;
+    }
+}
+@media only screen and (max-width: 1000px) {
+    .quiz-page main {
+        flex-direction: column;    
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .quiz-img {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 260px;
+        margin: 0 auto 12px;
+    }
+    #quiz-results {
+        flex-direction: column;
+        text-align: center;
+    }
+    #quiz-results img {
+        width: 60%;
     }
 }
 
