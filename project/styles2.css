@@ -216,13 +216,25 @@ footer a:hover{
     border-radius: 12px;
     margin: 0 0 10px 20px;
 }
-#population img{
-    flex: 1;
-    float: left;
-    width: 45%;
-    border-radius: 12px;
-    margin: 0 0 10px 20px;  
-        
+.photo-row {
+    display: flex;
+    gap: 20px;               /* the space between the two images */
+    align-items: flex-start;
+    margin-top: 16px;
+}
+
+.photo-row img {
+    min-width: 0;            /* lets them shrink instead of overflowing */
+    margin: 0;
+    border-radius: 12px;     /* keeps the rounded corners the old rule gave them */
+}
+
+.photo-row img:first-child {
+    flex: 1;                 /* lineup gets about two thirds */
+}
+
+.photo-row img:last-child {
+    flex: 1;                 /* map gets about one third */
 }
 
 
@@ -283,6 +295,9 @@ footer a:hover{
     float: none;
     width: 100%;
     margin: 16px 0 0;
+    }
+    .photo-row {
+    flex-direction: column;
     }
 }
 
