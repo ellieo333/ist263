@@ -268,13 +268,13 @@ footer a:hover{
 /* submit button, styled like your nav */
 #submit-quiz {
     display: block;
-    margin: 24px auto 0;
-    padding: 10px 28px;
+    margin: 25px auto 0;
+    padding: 15px 48px;
     background: #6f8fe7;
     color: #fffdf8;
     border: 3px solid #ffe4c4;
     border-radius: 1em;
-    font-size: 1.1em;
+    font-size: 2.1em;
     font-weight: bold;
     cursor: pointer;
 }
@@ -364,8 +364,13 @@ footer a:hover{
 .photo-row img:last-child {
     flex: 1;                
 }
-
-
+.quiz-img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+#thank-you-img{
+    display: none;
+}
 #selfie { 
     float: right; 
     width: 220px; 
