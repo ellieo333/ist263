@@ -28,6 +28,10 @@ h3 {
 p, li, a {
     font-size: 1.1em; 
 }
+.content-header{
+    text-align: center;
+    border: 4px groove #ffe4c4;
+}
 /* ---------- Layout ---------- */
 .row { 
     display: flex; 
@@ -37,13 +41,16 @@ p, li, a {
 .left-side, .right-side { 
     flex: 1; 
 }
+.home .left-side{
+    flex: 2;
+}
 /* ---------- Navigation/Footer ---------- */
 nav, footer { 
     background: #6f8fe7; 
     padding: 10px; 
     border-radius: 2em; 
     display: flex; 
-    width: 100%;
+    width: auto;
     
 }
 nav a {
@@ -93,6 +100,136 @@ footer a:hover{
 .social-icons img {
   width: 32px;
 }
+/*--------------HOME PAGE--------------*/
+
+.home nav{
+    padding-right: 0px;
+    padding-left: 0px;
+}
+.home #banner-img{
+    display: block;
+    height: auto; 
+    max-width: 100%;
+    margin: 0px;
+    width: 100%;
+   
+
+}
+.home nav, .home footer{
+    margin-right: 0px;
+    margin-left: 0px;
+}
+/* i wanted a fancy cloud border for my paragraph so i asked  AI (Claude) to help me figure out the right code to do so. */
+.cloud-wrap {
+    
+    margin: 30px auto;
+    filter: drop-shadow(1px 0 0 #000000) drop-shadow(-1px 0 0 #000000)
+            drop-shadow(0 1px 0 #000000) drop-shadow(0 -1px 0 #000000);
+}
+
+#cloud {
+    --r: 14px;
+    --d: 28px;
+    --o: calc(var(--r) + 1px);   /* new: bump tiles are 1px thicker so they overlap the middle */
+    border: var(--r) solid transparent;
+    border-radius: var(--r);
+    padding: 20px 30px;
+    background: #fffdf8;
+    background-origin: border-box;
+
+    mask:
+        linear-gradient(#000 0 0) padding-box,
+        radial-gradient(circle at 50% 100%, #000 calc(var(--r) - 1px), #0000 var(--r)) top / var(--d) var(--o) repeat-x,
+        radial-gradient(circle at 50% 0, #000 calc(var(--r) - 1px), #0000 var(--r)) bottom / var(--d) var(--o) repeat-x,
+        radial-gradient(circle at 100% 50%, #000 calc(var(--r) - 1px), #0000 var(--r)) left / var(--o) var(--d) repeat-y,
+        radial-gradient(circle at 0 50%, #000 calc(var(--r) - 1px), #0000 var(--r)) right / var(--o) var(--d) repeat-y;
+    mask-origin: border-box;
+}
+/* AI stopped helping here*/ 
+#cloud p{
+    text-align: center;
+}
+#breeds, #population, #dom-vs-wild{
+    background: #fcf7ec;
+    border: 10px groove #ffe4c4;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px #000000;
+    display: flow-root;
+}
+#population img, #dom-vs-wild img {
+    display: block;
+    border-radius: 12px;
+    margin-top: 16px;
+}
+
+/*--------------ABOUT PAGE-------------*/
+
+#about-nav{
+    margin-bottom: 30px;
+}
+/* one shared card style */
+#about-me, #cat-traits, #my-cats, #in-common, .cat-card {
+  background: #fcf7ec;
+  border: 10px groove #ffe4c4;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px #000000;
+}
+
+/* cat cards sit INSIDE #my-cats, so they get a lighter style */
+.cat-card {
+  display: flow-root;           
+  background: #fffdf8;
+  border: 3px solid #ffe4c4;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+.cat-card:last-child {
+  margin-bottom: 0;
+}
+
+/*--------------QUIZ PAGE--------------*/
+
+/*---------ALL PHOTO DESIGNS-----------*/
+
+#banner-img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+#breeds img{
+    float: right;
+    width: auto;
+    border-radius: 12px;
+    margin: 0 0 10px 20px;
+}
+#selfie { 
+    float: right; 
+    width: 220px; 
+    border: 4px solid #ffe4c4;
+    border-radius: 50%; 
+    margin: 0 0 10px 20px; 
+     
+}
+.about-cat-photo { 
+    float: left; 
+    width: 220px; 
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 12px; 
+    margin: 0 20px 10px 0; 
+}
+#cat-traits img {
+  display: block;
+  border-radius: 12px;
+  margin-top: 16px;
+}
+/*---------MOBILE DEVICE ALTERATIONS-----------*/
+
 @media only screen and (max-width: 900px) {
   .row { 
         flex-direction: column; 
@@ -123,114 +260,10 @@ footer a:hover{
     span{
         display: none;
     }
-    @media only screen and (max-width: 600px) {
-        .home #banner-img {
-            height: 200px;
-            object-fit: cover;   
-        }
+    #breeds img {
+    float: none;
+    width: 100%;
+    margin: 16px 0 0;
     }
 }
-/*--------------HOME PAGE--------------*/
 
-.home nav{
-    padding-right: 0px;
-    padding-left: 0px;
-}
-.home #banner-img{
-    display: block;
-    height: auto; 
-    max-width: 100%;
-    margin: 0px;
-    width: 100%;
-    padding: -20px;
-
-}
-.home nav, .home footer{
-    margin-right: 0px;
-    margin-left: 0px;
-}
-/* i wanted a fancy cloud border for my paragraph so i asked  AI (Claude) to help me figure out the right code to do so. */
-.cloud-wrap {
-    
-    margin: 30px auto;
-    filter: drop-shadow(1px 0 0 black) drop-shadow(-1px 0 0 black)
-            drop-shadow(0 1px 0 black) drop-shadow(0 -1px 0 black);
-}
-
-#cloud {
-    --r: 14px;
-    --d: 28px;
-    --o: calc(var(--r) + 1px);   /* new: bump tiles are 1px thicker so they overlap the middle */
-    border: var(--r) solid transparent;
-    border-radius: var(--r);
-    padding: 20px 30px;
-    background: #fffdf8;
-    background-origin: border-box;
-
-    mask:
-        linear-gradient(#000 0 0) padding-box,
-        radial-gradient(circle at 50% 100%, #000 calc(var(--r) - 1px), #0000 var(--r)) top / var(--d) var(--o) repeat-x,
-        radial-gradient(circle at 50% 0, #000 calc(var(--r) - 1px), #0000 var(--r)) bottom / var(--d) var(--o) repeat-x,
-        radial-gradient(circle at 100% 50%, #000 calc(var(--r) - 1px), #0000 var(--r)) left / var(--o) var(--d) repeat-y,
-        radial-gradient(circle at 0 50%, #000 calc(var(--r) - 1px), #0000 var(--r)) right / var(--o) var(--d) repeat-y;
-    mask-origin: border-box;
-}
-/* AI stopped helping here*/ 
-
-
-/*--------------ABOUT PAGE-------------*/
-
-#about-nav{
-    margin-bottom: 30px;
-}
-/* one shared card style */
-#about-me, #cat-traits, #my-cats, #in-common, .cat-card {
-  background: #fffdf8;
-  border: 10px groove bisque;
-  border-radius: 16px;
-  padding: 24px;
-  margin-bottom: 24px;
-  box-shadow: 0 4px 12px black;
-}
-
-/* cat cards sit INSIDE #my-cats, so they get a lighter style */
-.cat-card {
-  display: flow-root;           
-  background: #fffdf8;
-  border: 3px solid bisque;
-  border-radius: 12px;
-  padding: 16px;
-  margin-bottom: 20px;
-}
-.cat-card:last-child {
-  margin-bottom: 0;
-}
-
-/*--------------QUIZ PAGE--------------*/
-
-/*----Photos----*/
-#banner-img{
-    width: 100%;
-    height:auto;
-    display: block;
-}
-#selfie { 
-    float: right; 
-    width: 200px; 
-    border: 2px solid bisque; 
-    border-radius: 50%; 
-    margin: 0 0 10px 20px; 
-}
-.about-cat-photo { 
-    float: left; 
-    width: 220px; 
-    aspect-ratio: 1/1;
-    object-fit: cover;
-    border-radius: 12px; 
-    margin: 0 20px 10px 0; 
-}
-#cat-traits img {
-  display: block;
-  border-radius: 12px;
-  margin-top: 16px;
-}
