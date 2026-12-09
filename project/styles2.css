@@ -158,10 +158,11 @@ footer a:hover{
     box-shadow: 0 4px 12px #000000;
     display: flow-root;
 }
-#population img, #dom-vs-wild img {
+#dom-vs-wild img {
     display: block;
     border-radius: 12px;
     margin-top: 16px;
+    
 }
 
 /*--------------ABOUT PAGE-------------*/
@@ -203,6 +204,12 @@ footer a:hover{
 }
 #breeds img{
     float: right;
+    width: auto;
+    border-radius: 12px;
+    margin: 0 0 10px 20px;
+}
+#population img{
+    float: left;
     width: auto;
     border-radius: 12px;
     margin: 0 0 10px 20px;
