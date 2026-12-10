@@ -85,7 +85,7 @@
                     <img class="quiz-img" src="projectimages/trey2.jpg" alt="Trey waiting for food and conversation">
                     <div class="answer">
                         <input type="radio" id="q3a1" name="question3" value="3" required>
-                        <label for="q3a1">A. Always full of people and noise.</label>
+                        <label for="q3a1">A. Cozy, quiet, and full of sunny windows.</label>
                     </div>
                     <div class="answer">
                         <input type="radio" id="q3a2" name="question3" value="2" required>
@@ -93,7 +93,7 @@
                     </div>
                     <div class="answer">
                         <input type="radio" id="q3a3" name="question3" value="1" required>
-                        <label for="q3a3">C. Cozy, quiet, and full of sunny windows.</label>
+                        <label for="q3a3">C. Always full of people and noise.</label>
                     </div>
                 </fieldset>
 
@@ -133,11 +133,10 @@
                 <!--use margin to separate-->
                 <input id="submit-quiz" type="submit" value="See Your Score!">
             </form>
-            <div id="quiz-results" aria-live="polite">
-            
-                <img id="thank-you-img" src="projectimages/smilecatupdate2.png" alt="Thanks for playing!"> <!--have javascript add image in after user has played quiz and submitted results-->
+            <div id="quiz-results" aria-live="polite" hidden>
+                <div id="result-text"></div>
+                <img id="thank-you-img" src="projectimages/smilecatupdate2.png" alt="Thanks for playing!" hidden> 
             </div>
-            <!-- website for learning how to make a quiz in html and css: https://javascriptfundamentals.com/build-a-simple-interactive-quiz-with-html-a-beginners-guide/-->
             
         </div>
     </section>
@@ -201,5 +200,6 @@
         </div>
         
     </footer>
+    <script src="quiz.js"></script>
 </body>
 </html>

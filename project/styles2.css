@@ -15,8 +15,10 @@ img {
 h1, h2{
     font-family: "Bagel Fat One", system-ui;
     font-style: normal;
+    font-weight: lighter;
     letter-spacing: .7px;
     font-size: 2.2em; 
+    letter-spacing: 1px;
 }
 h3 { 
     font-size: 1.4em; 
@@ -101,7 +103,6 @@ nav a:hover, nav a.active {
     color: #FFFFFF;
     transform: scale(1.02); 
 }
-
 nav span, footer span { 
     display: none; 
 }            
@@ -109,7 +110,6 @@ footer div{
     flex: 1; 
     text-align: center; 
 }
-
 footer a:hover{
     background: #6699ff;
     color: #FFFFFF;
@@ -118,7 +118,6 @@ footer a:hover{
   display: block;
   margin-bottom: 6px;
 }
-
 .social-icons {
   display: flex;
   flex-wrap: wrap;
@@ -126,9 +125,7 @@ footer a:hover{
   align-content: center;
   gap: 12px;
 }
-.social-icons img {
-  width: 32px;
-}
+
 /*--------------HOME PAGE--------------*/
 
 .home nav{
@@ -159,8 +156,7 @@ footer a:hover{
     filter: drop-shadow(1px 0 0 #000000) drop-shadow(-1px 0 0 #000000)
             drop-shadow(0 1px 0 #000000) drop-shadow(0 -1px 0 #000000);
 }
-
-#cloud {
+#cloud, .cloud-title{
     --r: 14px;
     --d: 28px;
     --o: calc(var(--r) + 1px);   /* new: bump tiles are 1px thicker so they overlap the middle */
@@ -182,6 +178,19 @@ footer a:hover{
 #cloud p{
     text-align: center;
 }
+#quiz-results .cloud-wrap {
+    margin: 0 auto 16px;
+    width: 100%;
+    max-width: 100%;
+}
+.cloud-title h3 {
+    margin: 0;
+    text-align: center;
+    font-family: "Bagel Fat One", system-ui;   /* matches your other headings; delete if you prefer the current font */
+    font-weight: 400;        
+    letter-spacing: 1px;    
+    font-size: 1.5em;
+}
 #breeds, #population, #dom-vs-wild{
     background: #fcf7ec;
     border: 10px groove #ffe4c4;
@@ -190,12 +199,6 @@ footer a:hover{
     margin-bottom: 24px;
     box-shadow: 0 4px 12px #000000;
     display: flow-root;
-}
-#dom-vs-wild img {
-    display: block;
-    border-radius: 12px;
-    margin-top: 16px;
-    
 }
 .photo-row {
     display: flex;
@@ -206,7 +209,9 @@ footer a:hover{
 .photo-row img:first-child {
     margin-right: 30px;
 }
+
 /*--------------ABOUT PAGE-------------*/
+
 .lead-in{
     font-family: "Akaya Kanadaka", system-ui;
     font-style: normal;
@@ -225,7 +230,6 @@ footer a:hover{
   margin-bottom: 24px;
   box-shadow: 0 4px 12px #000000;
 }
-
 /* cat cards sit INSIDE #my-cats, so they get a lighter style */
 .cat-card {
   display: flow-root;           
@@ -240,10 +244,10 @@ footer a:hover{
 }
 
 /*--------------QUIZ PAGE--------------*/
+
 #quiz-nav {
     margin-bottom: 30px;
 }
-
 /* three columns */
 .quiz-page main {
     display: flex;
@@ -256,7 +260,6 @@ footer a:hover{
     display: flex;
     flex-direction: column;
 }
-
 /* the three cards, same look as the home page */
 #why-cat, #quiz, #care-needs {
     flex: 1;                      
@@ -266,7 +269,6 @@ footer a:hover{
     padding: 24px;
     box-shadow: 0 4px 12px #000000;
 }
-
 /* makes the "Why Get A Cat?" h1 match the other two headings */
 .quiz-page .content-header {
     font-size: 1.7em;
@@ -274,7 +276,6 @@ footer a:hover{
 .lead-in {
     font-weight: bold;
 }
-
 /* quiz questions: text on the left, photo on the right */
 .question {
     display: flow-root;
@@ -292,12 +293,6 @@ footer a:hover{
     font-weight: bold;
     padding: 0 8px;
 }
-.quiz-img {
-    float: right;
-    width: 35%;
-    border-radius: 12px;
-    margin: 0 0 10px 16px;
-}
 .answer {
     display: flex;
     align-items: flex-start;
@@ -309,7 +304,6 @@ footer a:hover{
     margin: 6px 0 0;
   
 }
-
 /* submit button, styled like your nav */
 #submit-quiz {
     display: block;
@@ -329,7 +323,7 @@ footer a:hover{
 #submit-quiz:hover {
     background: #6699ff;
 }
-
+/* paw print radio buttons*/
 input[type="radio"] {
     appearance: none;
     width: 30px;
@@ -348,12 +342,10 @@ input[type="radio"] {
 
     transition: background-color 0.2s, transform 0.2s;
 }
-
 input[type="radio"]:hover {
   transform: scale(1.1);
   background-color: #2a6fb0;
 }
-
 input[type="radio"]:checked {
   background-color: #000E54;   
 }
@@ -361,20 +353,28 @@ input[type="radio"]:focus-visible {
     background-color: #2a6fb0;   /* orange, so it stands out from blue and navy */
     transform: scale(1.2);
 }
-
 #quiz-results {
     display: flex;
-    align-items: center;
+    flex-direction: column;   /* text on top, image below */
     justify-content: center;
     gap: 16px;
-    margin-top: 24px;
-}
-#quiz-results img {
-    width: 80%;
+    text-align: center;
+    background: #fffdf8;
+    border: 3px solid #ffe4c4;
     border-radius: 12px;
-    border: 5px solid #6699ff;
-}
+    padding: 16px;
+    box-shadow: 0 4px 12px #000000;
+    margin-top: 16px;
 
+}
+#quiz-results[hidden] {
+    display: none;
+}
+#result-text {
+    margin: 0 auto 16px;
+    width: fit-content;     
+    max-width: 100%;
+}
 /* care list */
 .care-list {
     padding-left: 20px;
@@ -382,17 +382,11 @@ input[type="radio"]:focus-visible {
 .care-list li {
     margin-bottom: 14px;
 }
-#care-needs img {
-    display: block;
-    border-radius: 12px;
-    margin-top: 16px;
-}
 /* scalloped cloud border around the quiz */
 .quiz-page #middle-column {
     filter: drop-shadow(1px 0 0 #000000) drop-shadow(-1px 0 0 #000000)
             drop-shadow(0 1px 0 #000000) drop-shadow(0 -1px 0 #000000);
 }
-
 .quiz-page #quiz {
     --r: 14px;
     --d: 28px;
@@ -414,6 +408,9 @@ input[type="radio"]:focus-visible {
 
 /*---------ALL PHOTO DESIGNS-----------*/
 
+.social-icons img {
+  width: 32px;
+}
 #banner-img{
     width: 100%;
     height: auto;
@@ -425,11 +422,16 @@ input[type="radio"]:focus-visible {
     border-radius: 12px;
     margin: 0 0 10px 20px;
 }
-
 #bigcat-littlecat{
     width: 100%;         
     display: block;
     border-radius: 12px;
+}
+#dom-vs-wild img {
+    display: block;
+    border-radius: 12px;
+    margin-top: 16px;
+    
 }
 .photo-row {
     display: flex;
@@ -437,30 +439,32 @@ input[type="radio"]:focus-visible {
     align-items: flex-start;
     margin-top: 16px;
 }
-
 .photo-row img {
     min-width: 0;            
     margin: 0;
     border-radius: 12px;     
 }
-
 .photo-row img:first-child {
     flex: 1;                
 }
-
 .photo-row img:last-child {
     flex: 1;                
 }
+#quiz-results img {
+    width: 100%;
+    border-radius: 12px; 
+    box-shadow: 0 4px 12px #000000;   
+}
 .quiz-img {
+    float: right;
+    width: 35%;
+    border-radius: 12px;
+    margin: 0 0 10px 16px;
     aspect-ratio: 4 / 3;
     object-fit: cover;
 }
 .simbahat-photo{
     object-position: center 15%;
-}
-#thank-you-img{
-    /*display: none; -- wamt it to display after quiz is complete*/
-    width: 100%;
 }
 #selfie { 
     float: right; 
@@ -482,6 +486,11 @@ input[type="radio"]:focus-visible {
   display: block;
   border-radius: 12px;
   margin-top: 16px;
+}
+#care-needs img {
+    display: block;
+    border-radius: 12px;
+    margin-top: 16px;
 }
 /*---------MOBILE DEVICE ALTERATIONS-----------*/
 
@@ -507,7 +516,6 @@ input[type="radio"]:focus-visible {
         height: auto;
         margin: 0 0 12px 0;
     }
-    
     footer a{
         width: 100%;
         display: block;
@@ -530,7 +538,6 @@ input[type="radio"]:focus-visible {
         flex-direction: column;    
     }
 }
-
 @media only screen and (max-width: 600px) {
     .quiz-img {
         float: none;
