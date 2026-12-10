@@ -22,14 +22,14 @@ h3 {
     font-size: 1.4em; 
 }
 a {
-  color: #8b5a2b;            /* normal link color */
+  color: #8b5a2b;         
   text-decoration: none;
   font-size: 1.1em;
 }
 
 a:hover {
-  color: #d2691e;            /* color when hovered */
-  font-weight: bold;         /* bold on hover */
+  color: #d2691e;           
+  font-weight: bold;        
 }
 p, li{
     font-size: 1.2em;
@@ -44,19 +44,18 @@ p, li{
 .skip{
     background-color: #6f8fe7;
     padding: 8px;
-    border: 2px, solid, #000E54;
+    border: 2px solid #000E54;
     position: absolute; 
     left: -999px; 
     top: 10px;
     font-weight: bold;
 }
-.skip:focus, .skip:hover {
-    left: 5px;
-    color: #FFFFFF;
-    
-}
-.skip:hover{
-    font-size: 1.3em;
+.skip:focus {
+    position: static;      
+    display: block;
+    width: fit-content;    
+    margin: 5px auto;
+    color: #000E54;      
 }
 /* ---------- Layout ---------- */
 .row { 
@@ -260,7 +259,7 @@ footer a:hover{
 
 /* the three cards, same look as the home page */
 #why-cat, #quiz, #care-needs {
-    flex: 1;                       /* stretches each card to the same height */
+    flex: 1;                      
     background: #fcf7ec;
     border: 10px groove #ffe4c4;
     border-radius: 16px;
@@ -316,14 +315,14 @@ footer a:hover{
     display: block;
     box-sizing: border-box;
     width: 100%;
-    max-width: 360px;          /* never wider than the card, never wider than 360px */
-    margin: 25px auto 0;       /* auto left and right centers it */
+    max-width: 360px;          
+    margin: 25px auto 0;      
     padding: 15px 20px;
     background: #6f8fe7;
     color: #fffdf8;
     border: 3px solid #ffe4c4;
     border-radius: 1em;
-    font-size: 1.6em;          /* was 2.1em; raise it if you want it bigger on wide screens */
+    font-size: 1.6em;          
     font-weight: bold;
     cursor: pointer;
 }
@@ -394,9 +393,9 @@ input[type="radio"]:checked {
     --r: 14px;
     --d: 28px;
     --o: calc(var(--r) + 1px);
-    border: var(--r) solid transparent;   /* replaces the groove border */
+    border: var(--r) solid transparent;   
     border-radius: var(--r);
-    box-shadow: none;                     /* a box-shadow would get cut off by the mask */
+    box-shadow: none;                    
     background: #fcf7ec;
     background-origin: border-box;
 
