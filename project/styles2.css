@@ -42,15 +42,21 @@ p, li{
     border: 4px groove #ffe4c4;
 }
 .skip{
-    background-color: #ffA500;
+    background-color: #6f8fe7;
     padding: 8px;
-    border: 2px, solid, #000000;
-    position: absolute; /* position relative to top left corner (viewport)*/
-    left: -999px; /*pushes item off screen*/
+    border: 2px, solid, #000E54;
+    position: absolute; 
+    left: -999px; 
     top: 10px;
+    font-weight: bold;
 }
-.skip:focus {/* focus is when person is on the element*/
-    left: 10px;
+.skip:focus, .skip:hover {
+    left: 5px;
+    color: #FFFFFF;
+    
+}
+.skip:hover{
+    font-size: 1.3em;
 }
 /* ---------- Layout ---------- */
 .row { 
@@ -71,6 +77,7 @@ nav, footer {
     border-radius: 2em; 
     display: flex; 
     width: auto;
+    margin-bottom: 10px;
     
 }
 nav a {
@@ -106,7 +113,7 @@ footer div{
 
 footer a:hover{
     background: #6699ff;
-    text-decoration: underline;
+    color: #FFFFFF;
 }
 .footer-nav-links a, .footer-contact a {
   display: block;
