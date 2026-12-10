@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&family=Bagel+Fat+One&family=Kalam:wght@300;400;700&display=swap');
 /*------------DEFAULT PAGE STYLE-----------*/
 body {
   background-image: url("projectimages/background-paw.jpg");
@@ -11,22 +12,20 @@ img {
     max-width: 100%; 
     height: auto; 
 }
-
-h1, h2, h3 { 
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
-    letter-spacing: .5px; 
-}
-h1 { 
+h1, h2{
+    font-family: "Bagel Fat One", system-ui;
+    font-style: normal;
+    letter-spacing: .7px;
     font-size: 2.2em; 
 }
-h2 { 
-    font-size: 1.7em; 
-}
 h3 { 
-    font-size: 1.3em; 
+    font-size: 1.4em; 
 }
 p, li, a {
-    font-size: 1.1em; 
+    font-size: 1.2em;
+    font-family: "Kalam", cursive;
+    font-weight: 400;
+    font-style: normal; 
 }
 .content-header{
     text-align: center;
@@ -119,6 +118,10 @@ footer a:hover{
     margin-right: 0px;
     margin-left: 0px;
 }
+.home p{
+    font-family: "Akaya Kanadaka", system-ui;
+    font-style: normal;
+}
 /* i wanted a fancy cloud border for my paragraph so i asked  AI (Claude) to help me figure out the right code to do so. */
 .cloud-wrap {
     
@@ -174,7 +177,12 @@ footer a:hover{
     margin-right: 30px;
 }
 /*--------------ABOUT PAGE-------------*/
-
+.lead-in{
+    font-family: "Akaya Kanadaka", system-ui;
+    font-style: normal;
+    font-size: 2em;
+    text-align: center;
+}
 #about-nav{
     margin-bottom: 30px;
 }
@@ -246,6 +254,9 @@ footer a:hover{
     border-radius: 12px;
     padding: 16px;
     margin: 0 0 20px;
+    font-family: "Kalam", cursive;
+    font-weight: 400;
+    font-style: normal;
 }
 .question legend {
     font-weight: bold;
@@ -258,23 +269,30 @@ footer a:hover{
     margin: 0 0 10px 16px;
 }
 .answer {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
     margin-bottom: 8px;
 }
 .answer input {
     accent-color: #6f8fe7;
-    margin-right: 6px;
+    margin: 6px 0 0;
+  
 }
 
 /* submit button, styled like your nav */
 #submit-quiz {
     display: block;
-    margin: 25px auto 0;
-    padding: 15px 48px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 360px;          /* never wider than the card, never wider than 360px */
+    margin: 25px auto 0;       /* auto left and right centers it */
+    padding: 15px 20px;
     background: #6f8fe7;
     color: #fffdf8;
     border: 3px solid #ffe4c4;
     border-radius: 1em;
-    font-size: 2.1em;
+    font-size: 1.6em;          /* was 2.1em; raise it if you want it bigger on wide screens */
     font-weight: bold;
     cursor: pointer;
 }
@@ -286,11 +304,12 @@ footer a:hover{
 #quiz-results {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 16px;
     margin-top: 24px;
 }
 #quiz-results img {
-    width: 40%;
+    width: 80%;
     border-radius: 12px;
 }
 
@@ -344,6 +363,9 @@ footer a:hover{
     border-radius: 12px;
     margin: 0 0 10px 20px;
 }
+#dom-vs-wild img{
+    width: 100%;
+}
 .photo-row {
     display: flex;
     gap: 20px;              
@@ -368,8 +390,12 @@ footer a:hover{
     aspect-ratio: 4 / 3;
     object-fit: cover;
 }
+.simbahat-photo{
+    object-position: center 15%;
+}
 #thank-you-img{
-    display: none;
+    /*display: none; -- wamt it to display after quiz is complete*/
+    width: 100%;
 }
 #selfie { 
     float: right; 
