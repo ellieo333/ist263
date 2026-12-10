@@ -21,7 +21,17 @@ h1, h2{
 h3 { 
     font-size: 1.4em; 
 }
-p, li, a {
+a {
+  color: #8b5a2b;            /* normal link color */
+  text-decoration: none;
+  font-size: 1.1em;
+}
+
+a:hover {
+  color: #d2691e;            /* color when hovered */
+  font-weight: bold;         /* bold on hover */
+}
+p, li{
     font-size: 1.2em;
     font-family: "Kalam", cursive;
     font-weight: 400;
@@ -30,6 +40,17 @@ p, li, a {
 .content-header{
     text-align: center;
     border: 4px groove #ffe4c4;
+}
+.skip{
+    background-color: #ffA500;
+    padding: 8px;
+    border: 2px, solid, #000000;
+    position: absolute; /* position relative to top left corner (viewport)*/
+    left: -999px; /*pushes item off screen*/
+    top: 10px;
+}
+.skip:focus {/* focus is when person is on the element*/
+    left: 10px;
 }
 /* ---------- Layout ---------- */
 .row { 
@@ -70,8 +91,11 @@ footer a {
     border-radius: 1em; 
 }
 nav a:hover, nav a.active { 
-    background: #6699ff; 
+    background: #6699ff;
+    color: #FFFFFF;
+    transform: scale(1.02); 
 }
+
 nav span, footer span { 
     display: none; 
 }            
@@ -300,7 +324,34 @@ footer a:hover{
     background: #6699ff;
 }
 
-/* results: picture on the left, text on the right */
+input[type="radio"] {
+    appearance: none;
+    width: 30px;
+    height: 30px;
+    margin: 0 8px 0 0;
+    vertical-align: middle;
+    cursor: pointer;
+    border-color: #000E54;
+    background-color: #6699ff;
+    flex-shrink: 0;
+    
+    /* paw print shape -- help with AI*/
+    -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='22' cy='45' r='10'/><circle cx='40' cy='25' r='11'/><circle cx='60' cy='25' r='11'/><circle cx='78' cy='45' r='10'/><path d='M50 48C30 48 20 68 25 80C30 90 42 85 50 85C58 85 70 90 75 80C80 68 70 48 50 48Z'/></svg>") center / contain no-repeat;
+
+    mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='22' cy='45' r='10'/><circle cx='40' cy='25' r='11'/><circle cx='60' cy='25' r='11'/><circle cx='78' cy='45' r='10'/><path d='M50 48C30 48 20 68 25 80C30 90 42 85 50 85C58 85 70 90 75 80C80 68 70 48 50 48Z'/></svg>") center / contain no-repeat;
+
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+input[type="radio"]:hover {
+  transform: scale(1.1);
+  background-color: #2a6fb0;
+}
+
+input[type="radio"]:checked {
+  background-color: #000E54;   
+}
+
 #quiz-results {
     display: flex;
     align-items: center;
@@ -311,6 +362,7 @@ footer a:hover{
 #quiz-results img {
     width: 80%;
     border-radius: 12px;
+    border: 5px solid #6699ff;
 }
 
 /* care list */
@@ -363,8 +415,11 @@ footer a:hover{
     border-radius: 12px;
     margin: 0 0 10px 20px;
 }
-#dom-vs-wild img{
-    width: 100%;
+
+#bigcat-littlecat{
+    width: 100%;         
+    display: block;
+    border-radius: 12px;
 }
 .photo-row {
     display: flex;
@@ -435,13 +490,14 @@ footer a:hover{
     footer div + div {
         margin-top: 16px;
     }
-  .about-cat-photo, #selfie { 
+    .about-cat-photo, #selfie { 
         float: none;
         display: block;
         width: 100%;
-        max-width: 260px;
-        margin: 0 auto 12px;
+        height: auto;
+        margin: 0 0 12px 0;
     }
+    
     footer a{
         width: 100%;
         display: block;
