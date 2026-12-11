@@ -26,7 +26,7 @@ const resultRanges = [
     max: 15,
     title: "Certified Cat Person",
     message:
-      "You love a quiet home, a steady routine, and affection on your own terms, which is exactly what cats want too. I'd be surprised if you dont have a cat already! You and a cat were made for each other."
+      "You love a quiet home, a steady routine, and affection on your own terms, which is exactly what cats want too. I'd be surprised if you don't have a cat already! You and a cat were made for each other."
   }
 ];
 
