@@ -84,23 +84,27 @@ nav, footer {
 nav a {
   flex: 1;
   text-align: center;
-  color: #fffdf8;
+  color: #000E54;
   text-decoration: none;
   padding: 8px;
   border-radius: 1em;
-  font-weight: bold;
+  font-weight: bolder;
 }
 footer a { 
     flex: 1; 
     text-align: center; 
-    color: #fffdf8; 
+    color: #000E54; 
     text-decoration: none; 
     padding: 8px; 
     border-radius: 1em; 
+    font-weight: bolder;
+}
+footer p{
+    font-weight: bolder;
 }
 nav a:hover, nav a.active { 
     background: #6699ff;
-    color: #FFFFFF;
+    color: #000E54;
     transform: scale(1.02); 
 }
 nav span, footer span { 
@@ -112,7 +116,7 @@ footer div{
 }
 footer a:hover{
     background: #6699ff;
-    color: #FFFFFF;
+    color: #000E54;
 }
 .footer-nav-links a, .footer-contact a {
   display: block;
