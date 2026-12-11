@@ -22,6 +22,10 @@ h1, h2{
 }
 h3 { 
     font-size: 1.4em; 
+    font-family: "Kalam", cursive;
+    font-weight: bold;
+    font-style: normal; 
+    text-decoration: underline;
 }
 a {
   color: #8b5a2b;         
@@ -44,7 +48,8 @@ p, li{
     border: 4px groove #ffe4c4;
 }
 .skip{
-    background-color: #6f8fe7;
+    background-color: #6699ff;
+    color: #000000;
     padding: 8px;
     border: 2px solid #000E54;
     position: absolute; 
